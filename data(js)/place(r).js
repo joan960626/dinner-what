@@ -6,7 +6,7 @@ window.Restaurants = [
     type:'resturant',
     kind:'平民美食',
     money: '20～55',
-    rating:3,
+    rating:5,
     where: '824高雄市燕巢區深水里深興路106號',
     what: '22.7842,120.3702	凌晨五點還沒睡可以去，愛地瓜拉餅',
     link: 'https://maps.app.goo.gl/ZxEvt67GFk9AKu7H7',
